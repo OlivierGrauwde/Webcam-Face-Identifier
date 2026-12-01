@@ -1,0 +1,18 @@
+# Face data is biometric and personal, never commit it
+faces.json
+*.faces.json
+
+# Model files are large, get them with download_models.py
+*.onnx
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
